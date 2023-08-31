@@ -1,0 +1,23 @@
+VYOS router config:
+
+SET IPs
+1. set interfaces ethernet eth0 description SEC350-WAN
+2. set protocols static route 0.0.0.0/0 next-hop 10.0.17.2 #sets default gateway
+3. set interfaces ethernet eth1 address '192.168.0.1/24'
+4. set system name-server 'address'
+![image](https://github.com/ryanm292002/SEC-440/assets/71150667/34aeb0e3-c4b9-4991-bbd8-ee763015da49)
+
+
+
+SET NAT:  (we are setting up nat from lan to wan so lan can connect to internet 
+1.  set service nat source rule 10
+2. set service nat source rule 10 source address 10.0.0.0/24 
+3. set service nat source rule 10 outbound-interface eth0 (eth0 is the wan interface, going from lan to wan)
+4. set service nat source rule 10 translation address masquerade
+
+![image](https://github.com/ryanm292002/SEC-440/assets/71150667/e3a1248d-c438-486f-8256-e9b5a9c54d9e)
+
+
+
+
+
