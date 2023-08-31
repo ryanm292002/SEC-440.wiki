@@ -20,4 +20,10 @@ SET NAT:  (we are setting up nat from lan to wan so lan can connect to internet
 
 
 
+helpful links:
+https://docs.vyatta.com/en/supported-platforms/vrouter/configuration-vrouter/system-and-services/nat/nat-configuration-examples/masquerade-nat
+
+
+
+
 
