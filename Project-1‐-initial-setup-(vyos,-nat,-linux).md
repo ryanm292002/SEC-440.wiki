@@ -31,6 +31,8 @@ Vyos change passwd:
 `save`
 
 Ubuntu Change passwd
+`adduser ryan`
+`usermod -aG sudo ryan`
 
 helpful links:
 https://docs.vyatta.com/en/supported-platforms/vrouter/configuration-vrouter/system-and-services/nat/nat-configuration-examples/masquerade-nat
