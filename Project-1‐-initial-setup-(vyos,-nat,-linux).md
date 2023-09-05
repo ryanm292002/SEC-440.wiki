@@ -19,7 +19,18 @@ SET NAT:  (we are setting up nat from lan to wan so lan can connect to internet
 ![image](https://github.com/ryanm292002/SEC-440/assets/71150667/e3a1248d-c438-486f-8256-e9b5a9c54d9e)
 
 
+Linux change passwd centos/ create new user:
+`add user ryan`
+`passwd ryan`
+`usermod -aG wheel sammy`
 
+Vyos change passwd:
+`configure`
+`set system login user [username] authentication plaintext-password [password]`
+`Commit`
+`save`
+
+Ubuntu Change passwd
 
 helpful links:
 https://docs.vyatta.com/en/supported-platforms/vrouter/configuration-vrouter/system-and-services/nat/nat-configuration-examples/masquerade-nat
