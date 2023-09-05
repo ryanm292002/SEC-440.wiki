@@ -5,6 +5,7 @@ SET IPs
 2. set protocols static route 0.0.0.0/0 next-hop 10.0.17.2 #sets default gateway
 3. set interfaces ethernet eth1 address '192.168.0.1/24'
 4. set system name-server 'address'
+
 ![image](https://github.com/ryanm292002/SEC-440/assets/71150667/34aeb0e3-c4b9-4991-bbd8-ee763015da49)
 
 
