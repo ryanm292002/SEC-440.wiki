@@ -22,7 +22,7 @@ SET NAT:  (we are setting up nat from lan to wan so lan can connect to internet
 Linux change passwd centos/ create new user:
 `add user ryan`
 `passwd ryan`
-`usermod -aG wheel sammy`
+`usermod -aG wheel ryan`
 
 Vyos change passwd:
 `configure`
