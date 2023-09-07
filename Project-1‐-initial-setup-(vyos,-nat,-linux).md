@@ -15,7 +15,7 @@ VYOS1 commands:
 VYOS 2 commands:
 
 
-**NOTE**: in order to ssh into web01 (port 22), or access the webserver (port 80) from WAN you have to use the eth0 address from the VYOS router. 
+**NOTE**: in order to ssh into web01 (port 22), or access the webserver (port 80) from WAN you have to use the eth0 address from the VYOS routers/ the virtual IP setup. 
 
 VYOS1 commands: <br>
 `vyos@fw-ryan01:~$ show configuration commands` <br>
