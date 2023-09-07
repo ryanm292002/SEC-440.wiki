@@ -124,7 +124,7 @@ VYOS 2 commands: <br>
 
 
 
-`Linux change passwd centos/ create new user:`
+Linux change passwd centos/ create new user:
 ``add user ryan``
 ``passwd ryan``
 ``usermod -aG wheel ryan``
