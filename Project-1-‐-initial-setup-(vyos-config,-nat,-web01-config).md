@@ -1,13 +1,13 @@
-Deliverable links
-VYOS router 1 configuration
+# Deliverable links
+[VYOS router 1 configuration](https://github.com/ryanm292002/SEC-440/blob/main/vyos1)
 VYOS router 1 commands
-VYOS router 2 configuration
+[VYOS router 2 configuration](https://github.com/ryanm292002/SEC-440/blob/main/vyos2)
 VYOS router 2 commands
 Web01 config (mfa ssh)
-Reflection #1
+[Reflection #1](https://github.com/ryanm292002/SEC-440/wiki/Reflections#reflection-project-1)
 
 
-What was added to each VYOS Router:
+# What was added to each VYOS Router:
 - IP configuration for Eth0 and Eth1 (LAN/WAN)
 - Default Gateway (static route with next hop of 10.0.17.2)
 - Nat Destination rule 10 "port forward for HTTP for web01" (Accessing web01 from WAN)
@@ -17,12 +17,7 @@ What was added to each VYOS Router:
 - Set SSH listening address as 10.0.17.25 on VYOS1(WAN interface address), 10.0.17.85 on VYOS2 (PORT 22)
 - System name server = 10.0.17.2
 
-
-
-**NOTE**: in order to ssh into web01 (port 22), or access the webserver (port 80) from WAN you have to use the eth0 address from the VYOS routers/ the virtual IP setup. 
-
-
-
+# Web 01 MFA
 
 VYOS 2 commands: <br>
 `set high-availability vrrp group LAN address 10.0.5.1/24` <br>
@@ -75,12 +70,9 @@ VYOS 2 commands: <br>
 `set system syslog global facility all level 'info'` <br>
 `set system syslog global facility protocols level 'debug'`
 
-Testing (Deliverables):
-Week 1 Tests
-1. xubuntu-wan trace: `trace path -m 4 -b champlain.edu` 
-2. xubuntu-lan trace: `trace path -m 4 -b champlain.edu`
-3. 
 
+
+**NOTE**: in order to ssh into web01 (port 22), or access the webserver (port 80) from WAN you have to use the eth0 address from the VYOS routers/ the virtual IP setup. 
 
 Linux change passwd centos/ create new user:
 ``add user ryan``
