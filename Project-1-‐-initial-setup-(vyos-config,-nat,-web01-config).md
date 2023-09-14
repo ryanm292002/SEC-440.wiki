@@ -1,4 +1,11 @@
-VYOS router config:
+Deliverable links
+VYOS router 1 configuration
+VYOS router 1 commands
+VYOS router 2 configuration
+VYOS router 2 commands
+Web01 config (mfa ssh)
+Reflection #1
+
 
 What was added to each VYOS Router:
 - IP configuration for Eth0 and Eth1 (LAN/WAN)
