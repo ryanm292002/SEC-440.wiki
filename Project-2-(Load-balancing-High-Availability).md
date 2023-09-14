@@ -1,7 +1,7 @@
 # Plan
 1. Set up opt network (Operational/optional/ common term for network segment for network operations like load balancing)
 - ip
-- NAT/DNS (setup listening address for OPT, NAT for OPT network to translate to WAN network to reach network)) 
+- NAT/DNS (setup listening address for OPT, NAT source for OPT network to translate/masquerade to WAN network to reach network)) 
 - vrrp (vrrp on vyos routers for opt)
 2. Web02 setup 
 - httpd
@@ -12,6 +12,7 @@
 - Load balance web01+web02
 - curl is helpful
 - use ss -tlpn for ports
+
 4. use keepalived 
 5. update nat rules to point ha proxy to vrrp ip of HA proxy (10.0.6)
 
