@@ -2,10 +2,11 @@
 - ip
 - NAT/DNS (setup listening address for OPT, NAT for OPT network to translate to WAN network to reach network)) 
 - vrrp (vrrp on vyos routers for opt)
-2. Web02 setup
+2. Web02 setup 
 - httpd
 - setup pages for web01 and web02
 - configuration
+- FIREWALL RULES FOR HTPP/HTTPD 
 3. HA Proxy
 - Load balance web01+web02
 - curl is helpful
