@@ -10,9 +10,6 @@ What was added to each VYOS Router:
 - Set SSH listening address as 10.0.17.25 on VYOS1(WAN interface address), 10.0.17.85 on VYOS2 (PORT 22)
 - System name server = 10.0.17.2
 
-VYOS1 commands:
-
-VYOS 2 commands:
 
 
 **NOTE**: in order to ssh into web01 (port 22), or access the webserver (port 80) from WAN you have to use the eth0 address from the VYOS routers/ the virtual IP setup. 
