@@ -3,7 +3,7 @@
 VYOS router 1 commands  <br/>
 [VYOS router 2 configuration](https://github.com/ryanm292002/SEC-440/blob/main/vyos2) <br/>
 [VYOS router 2 commands](https://github.com/ryanm292002/SEC-440/blob/main/VYOS2%20Commands)  <br/>
-[Web01 config (mfa ssh)] (https://github.com/ryanm292002/SEC-440/wiki/Project-1-%E2%80%90-initial-setup-(vyos-config,-nat,-web01-config)#web-01-mfa) <br/>
+[Web01 config (mfa ssh)]  <br/>
 [Reflection #1](https://github.com/ryanm292002/SEC-440/wiki/Reflections#reflection-project-1) <br/>
 
 
