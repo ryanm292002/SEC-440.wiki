@@ -1,7 +1,7 @@
-1. Set up opt network
+1. Set up opt network (Operational/optional/ common term for network segment for network operations like load balancing)
 - ip
-- NAT/DNS
-- vrrp
+- NAT/DNS (setup listening address for OPT, NAT for OPT network to translate to WAN network to reach network)) 
+- vrrp (vrrp on vyos routers for opt)
 2. Web02 setup
 - httpd
 - setup pages for web01 and web02
@@ -12,3 +12,5 @@
 - use ss -tlpn for ports
 4. use keepalived 
 5. update nat rules to point ha proxy to vrrp ip of HA proxy (10.0.6)
+
+password reset (centos): https://www.tecmint.com/reset-forgotten-root-password-in-centos-7-rhel-7/
