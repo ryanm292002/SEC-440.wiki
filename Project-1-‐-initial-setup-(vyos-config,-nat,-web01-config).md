@@ -1,10 +1,10 @@
 # Deliverable links
-[VYOS router 1 configuration](https://github.com/ryanm292002/SEC-440/blob/main/vyos1) '
-VYOS router 1 commands  '
-[VYOS router 2 configuration](https://github.com/ryanm292002/SEC-440/blob/main/vyos2) '
-[VYOS router 2 commands](https://github.com/ryanm292002/SEC-440/blob/main/VYOS2%20Commands)  '
-Web01 config (mfa ssh)  '
-[Reflection #1](https://github.com/ryanm292002/SEC-440/wiki/Reflections#reflection-project-1)
+[VYOS router 1 configuration](https://github.com/ryanm292002/SEC-440/blob/main/vyos1) <br/>
+VYOS router 1 commands  <br/>
+[VYOS router 2 configuration](https://github.com/ryanm292002/SEC-440/blob/main/vyos2) <br/>
+[VYOS router 2 commands](https://github.com/ryanm292002/SEC-440/blob/main/VYOS2%20Commands)  <br/>
+Web01 config (mfa ssh)  <br/>
+[Reflection #1](https://github.com/ryanm292002/SEC-440/wiki/Reflections#reflection-project-1) <br/>
 
 
 # What was added to each VYOS Router:
