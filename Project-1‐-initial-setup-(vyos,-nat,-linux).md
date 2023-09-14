@@ -119,6 +119,11 @@ VYOS 2 commands: <br>
 `set system syslog global facility all level 'info'` <br>
 `set system syslog global facility protocols level 'debug'`
 
+Testing (Deliverables):
+Week 1 Tests
+1. xubuntu-wan trace: `trace path -m 4 -b champlain.edu` 
+2. xubuntu-lan trace: `trace path -m 4 -b champlain.edu`
+3. 
 
 
 Linux change passwd centos/ create new user:
