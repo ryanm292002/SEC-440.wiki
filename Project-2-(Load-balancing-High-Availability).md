@@ -1,3 +1,4 @@
+# Plan
 1. Set up opt network (Operational/optional/ common term for network segment for network operations like load balancing)
 - ip
 - NAT/DNS (setup listening address for OPT, NAT for OPT network to translate to WAN network to reach network)) 
@@ -13,5 +14,11 @@
 - use ss -tlpn for ports
 4. use keepalived 
 5. update nat rules to point ha proxy to vrrp ip of HA proxy (10.0.6)
+
+# Extra stuff
+
+`firewall-cmd --permanent --zone=public --add-service=http`
+`firewall-cmd --permanent --zone=public --add-service=https`
+`firewall-cmd --reload`
 
 password reset (centos): https://www.tecmint.com/reset-forgotten-root-password-in-centos-7-rhel-7/
