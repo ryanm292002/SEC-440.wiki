@@ -6,3 +6,16 @@
 3. newer versions of mariadb have galera for clustering, simpler to setup
 (week 2)
 4. setup web application on the setup database
+
+
+
+
+
+
+remove: mariadb setup
+`root@www:~# [systemctl](https://www.server-world.info/en/command/html/systemctl.html) stop mariadb
+`
+`root@www:~# [rm](https://www.server-world.info/en/command/html/rm.html) -rf /var/lib/mysql/*
+`
+`root@www:~# mysql_install_db --datadir=/var/lib/mysql --user=mysql`
+root@www:~# [systemctl](https://www.server-world.info/en/command/html/systemctl.html) start mariadb
