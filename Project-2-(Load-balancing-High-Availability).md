@@ -16,10 +16,10 @@
 5. update nat rules to point ha proxy to vrrp ip of HA proxy (10.0.6)
 
 # Links to configs 
-vyos1
-vyos2
-ha1
-ha2
+[vyos1](https://github.com/ryanm292002/SEC-440/blob/main/project2/vyos1)
+[vyos2](https://github.com/ryanm292002/SEC-440/blob/main/project2/vyos2)
+[ha1](https://github.com/ryanm292002/SEC-440/tree/main/project2/ha1)
+[ha2](https://github.com/ryanm292002/SEC-440/tree/main/project2/ha2)
 web02
 
 
