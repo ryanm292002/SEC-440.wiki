@@ -8,7 +8,8 @@
 4. setup web application on the setup database
 
 
-
+Documentation used to setup databaseclusters:
+https://www.server-world.info/en/note?os=Ubuntu_22.04&p=mariadb&f=1
 
 
 
