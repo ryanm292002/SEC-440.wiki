@@ -15,6 +15,14 @@
 4. use keepalived 
 5. update nat rules to point ha proxy to vrrp ip of HA proxy (10.0.6)
 
+# Links to configs 
+vyos1
+vyos2
+ha1
+ha2
+web02
+
+
 
 # HaProxy/Keepalived (ubuntu) 
 https://tecadmin.net/setup-ip-failover-on-ubuntu-with-keepalived/
