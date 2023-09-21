@@ -1,3 +1,6 @@
+
+[Project 2 reflection](https://github.com/ryanm292002/SEC-440/wiki/Reflections#project-2-reflection)
+
 # Plan
 1. Set up opt network (Operational/optional/ common term for network segment for network operations like load balancing)
 - ip
@@ -35,4 +38,3 @@ https://tecadmin.net/setup-ip-failover-on-ubuntu-with-keepalived/
 
 password reset (centos): https://www.tecmint.com/reset-forgotten-root-password-in-centos-7-rhel-7/
 
-[Project 2 reflection](https://github.com/ryanm292002/SEC-440/wiki/Reflections#project-2-reflection)
