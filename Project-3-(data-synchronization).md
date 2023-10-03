@@ -10,8 +10,10 @@
 
 Documentation used to setup mariadb:
 https://www.server-world.info/en/note?os=Ubuntu_22.04&p=mariadb&f=1
-setup mariadb gluster:
+setup mariadb galera:
 https://www.server-world.info/en/note?os=Ubuntu_22.04&p=mariadb&f=5
+
+
 
 
 
