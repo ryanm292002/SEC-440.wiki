@@ -21,6 +21,11 @@ I setup a statistics frontend on the loadbalancers which check for which devices
 
 
 
+how to upgrade php so I can access momota (web1,web2 were on php 5.4.16, momota requires at least 7.2.5)
+https://www.ezeelogin.com/kb/article/12/how-to-upgrade-php-to-7-4-on-centos-7-393.html
+
+
+
 
 
 remove: mariadb setup
