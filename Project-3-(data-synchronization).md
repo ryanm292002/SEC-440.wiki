@@ -14,6 +14,12 @@ setup mariadb galera:
 https://www.server-world.info/en/note?os=Ubuntu_22.04&p=mariadb&f=5
 
 
+# Checking for load balancing
+
+I setup a statistics frontend on the loadbalancers which check for which devices are connected, since I put the 'check' option in the mysqlcluster haproxy config it checks for connection and u1,u2,u3 are all up
+![image](https://github.com/ryanm292002/SEC-440/assets/71150667/4cff7ff4-51b8-4b21-a216-ca4b2c8842bb)
+
+
 
 
 
