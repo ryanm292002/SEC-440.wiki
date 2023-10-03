@@ -114,7 +114,7 @@ To set up Matomo on your CentOS web servers with database replication between th
 
 7. **Complete the Wizard:**
 
-   Follow the on-screen instructions to complete the Matomo Setup Wizard. This includes configuring other settings such as the Matomo super user account, website details, and tracking code. Ensure that you set up the super user account with a strong password as it will be used to access the Matomo admin interface.
+  ![image](https://github.com/ryanm292002/SEC-440/assets/71150667/56ea875b-5cb1-410d-8524-f5e8d03ea69d)
 
 8. **Finish Installation:**
 
