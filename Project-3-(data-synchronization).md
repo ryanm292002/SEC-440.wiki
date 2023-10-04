@@ -142,3 +142,10 @@ https://www.ezeelogin.com/kb/article/12/how-to-upgrade-php-to-7-4-on-centos-7-39
 `
 `root@www:~# mysql_install_db --datadir=/var/lib/mysql --user=mysql`
 root@www:~# [systemctl](https://www.server-world.info/en/command/html/systemctl.html) start mariadb
+
+# helpful links:
+- https://webhostinggeeks.com/howto/how-to-configure-haproxy-for-mysql-load-balancing/ 
+- https://bobcares.com/blog/mysql-load-balancing-with-haproxy/
+- https://www.howtoforge.com/how-to-install-matomo-web-analytics-on-centos-7/
+- https://www.rosehosting.com/blog/how-to-install-matomo-web-analytics-on-ubuntu-20-04/
+- https://www.ezeelogin.com/kb/article/12/how-to-upgrade-php-to-7-4-on-centos-7-393.html
