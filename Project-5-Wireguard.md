@@ -1,19 +1,19 @@
 Connecting Amazon Virtual instance (Ubuntu 22.04) to our xubuntu-lan through a wireguard tunnel. 
 
-Step 1
+# Step 1
 - Create instance free ubuntu instance on AWS via EC2
 
-Step 2
+# Step 2
 - Create new key pair for wireguard, download the pem file to xbuntu lan, run chmod 400 on it
 
-Step 3
+# Step 3
 - Edit Firewall rule to allow udp 51900 as that port is used by wireguard
 
-Step 4
+# Step 4
 Install Wireguard on xbuntu lan aswell as your amazon ubuntu instance
 `Sudo apt-get install wireguard`
 
-Step 5
+# Step 5
 Create key pairs on both aws and x-lan
 `sudo -i`
 
@@ -27,28 +27,28 @@ Create key pairs on both aws and x-lan
 
 `sudo cat /etc/wireguard/private.key | wg pubkey | sudo tee /etc/wireguard/public.key`
 
-Step 6 
+# Step 6 
 Configure Wireguard interfaces
 
 AWS:
-ip link add dev wg0 type wireguard
+`ip link add dev wg0 type wireguard`
 
-ip address add dev wg0 10.0.101.1/24
+`ip address add dev wg0 10.0.101.1/24`
 
-wg set wg0 private-key /etc/wireguard/private.key
+`wg set wg0 private-key /etc/wireguard/private.key`
 
-wg set wg0 listen-port 51900
+`wg set wg0 listen-port 51900`
 
-ip link set wg0 up
+`ip link set wg0 up`
 
 
 Xbuntu:
-Same as AWS but change address to 10.0.101.2/24
+Same as AWS but change address to 1`0.0.101.2/24`
 
 
 Check for interfaces with `wg` and `ip a`
 
-Step 7
+# Step 7
 Add xbuntu-lan as peer to aws ubuntu: (on aws ubuntu box run this command):
 wg set wg0 peer [key] allowed-ips 10.0.101.2/32 endpoint 10.0.5.6:51900
 
