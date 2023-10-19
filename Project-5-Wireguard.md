@@ -62,6 +62,20 @@ Xbuntu Config:
 AWS ubuntu config:
 ![image](https://github.com/ryanm292002/SEC-440/assets/71150667/be75b074-eac1-4b9d-b2f8-38312db421c1)
 
+# Step 8
+
+Save the wireguard config to a config file for ease of start/stop:
+`wg showconf wg0 | tee /etc/wireguard/wg0.conf`
+
+Add 10.0.101.1 under interface section of wg0.conf for AWS
+
+Add 10.0.101.2 under interface section of wg0.conf for xbuntulan
+# Step 9 Run this to sync the tunnel between the two end points:
+wg-quick up wg0
+wg-quick down wg0
+
+wg show to confirm the tunnel is working 
+
 
 
 
